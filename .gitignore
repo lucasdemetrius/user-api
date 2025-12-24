@@ -1,0 +1,17 @@
+# Go
+bin/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Go modules
+/vendor/
+
+# Env
+.env
+
+# IDE
+.vscode/
+.idea/
